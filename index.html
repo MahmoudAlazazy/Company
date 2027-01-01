@@ -228,8 +228,12 @@ section{position:relative}
 .projt{display:flex;gap:24px;width:max-content;animation:projloop 70s linear infinite;will-change:transform}
 .projt:hover,.projt:focus-within{animation-play-state:paused}
 @keyframes projloop{from{transform:translateX(0)}to{transform:translateX(calc(50% + 12px))}}
+@keyframes projloopLTR{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 12px))}}
+html[dir=ltr] .projt{animation-name:projloopLTR}
 @media (max-width:860px){.proj{width:300px}.projt{gap:18px}
-@keyframes projloop{from{transform:translateX(0)}to{transform:translateX(calc(50% + 9px))}}}
+@keyframes projloop{from{transform:translateX(0)}to{transform:translateX(calc(50% + 9px))}}
+@keyframes projloopLTRm{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 9px))}}
+html[dir=ltr] .projt{animation-name:projloopLTRm}}
 @media (prefers-reduced-motion:reduce){.projrail{overflow-x:auto}.projt{animation:none}}
 /* testimonials */
 .quotes{background:var(--band)}
@@ -238,6 +242,8 @@ section{position:relative}
 .qset{display:flex;gap:24px}
 .qrail:hover .qtrack,.qrail:focus-within .qtrack,.qrail.is-paused .qtrack{animation-play-state:paused}
 @keyframes qloop{from{transform:translateX(0)}to{transform:translateX(calc(50% + 12px))}}
+@keyframes qloopLTR{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 12px))}}
+html[dir=ltr] .qtrack{animation-name:qloopLTR}
 @media (prefers-reduced-motion:reduce){.qrail{overflow-x:auto}.qtrack{animation:none}}
 .qtrack::-webkit-scrollbar{height:8px}
 .qtrack::-webkit-scrollbar-track{background:#F4F0E4;border-radius:8px}

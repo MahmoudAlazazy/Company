@@ -227,8 +227,12 @@ section{position:relative}
 .projt{display:flex;gap:24px;width:max-content;animation:projloop 70s linear infinite;will-change:transform}
 .projt:hover,.projt:focus-within{animation-play-state:paused}
 @keyframes projloop{from{transform:translateX(0)}to{transform:translateX(calc(50% + 12px))}}
+@keyframes projloopLTR{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 12px))}}
+html[dir=ltr] .projt{animation-name:projloopLTR}
 @media (max-width:860px){.proj{width:300px}.projt{gap:18px}
-@keyframes projloop{from{transform:translateX(0)}to{transform:translateX(calc(50% + 9px))}}}
+@keyframes projloop{from{transform:translateX(0)}to{transform:translateX(calc(50% + 9px))}}
+@keyframes projloopLTRm{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 9px))}}
+html[dir=ltr] .projt{animation-name:projloopLTRm}}
 @media (prefers-reduced-motion:reduce){.projrail{overflow-x:auto}.projt{animation:none}}
 /* testimonials */
 .quotes{background:var(--band)}
