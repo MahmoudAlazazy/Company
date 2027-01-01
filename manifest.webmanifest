@@ -1,0 +1,24 @@
+{
+  "name": "بنيان — Bunyan",
+  "short_name": "بنيان",
+  "description": "بنيان شركة برمجة سعودية تبني تطبيقات الجوال وأنظمة الويب والمتاجر الإلكترونية، من التحليل والتصميم إلى الإطلاق والدعم بعد التسليم. اطلب عرض سعر مكتوب بالريال السعودي.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFCF2",
+  "theme_color": "#0B3122",
+  "icons": [
+    {
+      "src": "/assets/brand/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/brand/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
