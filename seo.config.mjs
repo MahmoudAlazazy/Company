@@ -52,6 +52,16 @@ export const pages = {
     },
     schema: ['Organization', 'LocalBusiness', 'BreadcrumbList', 'ItemList']
   },
+  'about.html': {
+    title: 'من نحن — شركة برمجة سعودية تبني منتجات رقمية | بنيان',
+    description: 'بنيان شركة برمجية سعودية تبني تطبيقات الجوال وأنظمة الويب والمتاجر. منهجية عمل مكتوبة، ملكية كاملة للكود، وتسليم على مراحل موثقة من التحليل إلى ما بعد الإطلاق.',
+    path: '/about.html',
+    type: 'website',
+    priority: '0.7',
+    changefreq: 'monthly',
+    crumb: 'من نحن',
+    schema: ['Organization', 'LocalBusiness', 'BreadcrumbList']
+  },
   'works.html': {
     title: 'أعمالنا — نماذج مشاريع تطبيقات وأنظمة ومتاجر | بنيان',
     description: 'نماذج من أنواع المشاريع التي تنفذها بنيان: تطبيقات الجوال، أنظمة ولوحات التحكم، المتاجر الإلكترونية، الأتمتة، التصميم، والظهور في محركات البحث. اطلب مشروعك بنطاق عمل مكتوب.',
