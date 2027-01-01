@@ -366,8 +366,8 @@ footer a:hover{color:var(--gold-200)}
 .filters button{font:inherit;font-size:14px;font-weight:600;color:#3D534C;background:#fff;border:1px solid #E7EDE9;border-radius:999px;padding:10px 18px;cursor:pointer;transition:.2s}
 .filters button:hover{border-color:var(--gold-200)}
 .filters button.is-on{background:var(--green-900);color:#fff;border-color:var(--green-900)}
-.wgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.wcard{background:#fff;border:1px solid #EDF1EE;border-radius:18px;overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:.25s}
+.wgrid{display:flex;flex-wrap:wrap;gap:26px;justify-content:center}
+.wcard{background:#fff;border:1px solid #EDF1EE;border-radius:18px;overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:.25s;flex:0 0 calc((100% - 52px)/3);max-width:calc((100% - 52px)/3)}
 .wcard:hover{box-shadow:0 24px 46px -26px rgba(11,49,34,.35);transform:translateY(-3px)}
 .wimg{position:relative;background:#E8EFEC;aspect-ratio:1200/975;overflow:hidden}
 .wimg .shot{width:100%;height:100%;object-fit:cover;display:block}
@@ -378,8 +378,8 @@ footer a:hover{color:var(--gold-200)}
 .wbody p{font-size:14.5px;color:var(--body);line-height:1.9}
 .wbody .tags{margin-bottom:0}
 .wcard.is-hidden{display:none}
-@media (max-width:1024px){.wgrid{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:768px){.wgrid{grid-template-columns:1fr}.wimg{height:auto}.filters{margin-bottom:28px}}
+@media (max-width:1024px){.wcard{flex-basis:calc((100% - 26px)/2);max-width:calc((100% - 26px)/2)}}
+@media (max-width:768px){.wcard{flex-basis:100%;max-width:100%}.wimg{height:auto}.filters{margin-bottom:28px}}
 a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
 </style>
 <style>
@@ -569,8 +569,17 @@ html{overflow-x:clip}
         <button type="button" data-filter="realestate" class="">عقاري</button>
         <button type="button" data-filter="jobs" class="">توظيف</button>
         <button type="button" data-filter="systems" class="">أنظمة</button>
+        <button type="button" data-filter="web" class="">مواقع</button>
     </div>
         <div class="wgrid" id="wgrid">
+      <article class="wcard" data-cat="realestate web">
+        <div class="wimg"><img class="shot" src="assets/img/projects/diyar.webp" alt="الصفحة الرئيسية لموقع ديار العقاري" loading="eager"></div>
+        <div class="wbody">
+          <div class="tags"><span class="tag">عقاري</span><span class="tag">مواقع</span></div>
+          <h3>ديار (SAKNA) — موقع عقاري</h3>
+          <p>موقع يعرض الوحدات العقارية ببحث وتصفية حسب النوع والمدينة والسعر، مع صفحات للمشروعات والمقالات ونظام استشارات ولوحة إدارة للمحتوى.</p>
+        </div>
+      </article>
       <article class="wcard" data-cat="store mobile">
         <div class="wimg"><img class="shot" src="assets/img/projects/treno.webp" alt="شاشة المتجر في تطبيق Treno" loading="eager"></div>
         <div class="wbody">
