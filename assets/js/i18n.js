@@ -431,7 +431,7 @@
 "شاشات تطبيق مدار فود: الرئيسية وتفاصيل المنتج وإتمام الطلب": "Madar Food app screens: home, product details and checkout",
 "شاشتا تطبيق توصيلة: تفاصيل الأتوبيس للراكب وطلبات السائق": "Two Tawseela app screens: bus details for the rider and driver requests",
 "لوحة تحكم نظام إدارة علاقات العملاء والوحدات العقارية": "Dashboard of the real estate CRM and units system",
-"آراء عملاء اشتغلنا معاهم على مشاريع حقيقية": "What our clients say about working with us"
+"آراء عملاء اشتغلنا معاهم على مشاريع حقيقية": "Reviews from clients we have built real projects with"
 };
   var META = {
 "404.html": {
