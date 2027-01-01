@@ -573,6 +573,20 @@
       }
     }
 
+    // روابط واتساب الجاهزة: الرسالة المسبقة تتبع اللغة
+    var WA_AR = 'السلام عليكم، أرغب في طلب استشارة تقنية لمشروعي.';
+    var WA_EN = 'Hello, I would like to request a technical consultation for my project.';
+    var links = document.querySelectorAll('a[href*="wa.me"]');
+    for (var li = 0; li < links.length; li++) {
+      var a = links[li];
+      if (!a.dataset.waBase) {
+        var u = new URL(a.href);
+        if (!u.searchParams.get('text')) continue;
+        a.dataset.waBase = u.origin + u.pathname;
+      }
+      a.href = a.dataset.waBase + '?text=' + encodeURIComponent(en ? WA_EN : WA_AR);
+    }
+
     var btn = document.getElementById('langBtn');
     if (btn) {
       btn.textContent = en ? 'عربي' : 'EN';

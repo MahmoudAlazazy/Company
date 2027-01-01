@@ -678,9 +678,11 @@ html{overflow-x:clip}
   f.addEventListener('submit',function(e){
     e.preventDefault();
     var g=function(id){var el=document.getElementById(id);return el?el.value.trim():'';};
-    if(!g('f-name')||!g('f-email')||!g('f-msg')){ alert('اكتب الاسم والبريد وتفاصيل المشروع أولًا.'); return; }
-    var body='الاسم: '+g('f-name')+'\nالبريد: '+g('f-email')+'\nالجوال: '+(g('f-phone')||'غير مذكور')+'\nنوع المشروع: '+g('f-type')+'\n\nتفاصيل المشروع:\n'+g('f-msg');
-    var subject='طلب مشروع — '+g('f-type');
+    var EN=document.documentElement.lang==='en';
+    if(!g('f-name')||!g('f-email')||!g('f-msg')){ alert(EN?'Please write your name, email and project details first.':'اكتب الاسم والبريد وتفاصيل المشروع أولًا.'); return; }
+    var L=EN?{n:'Name: ',e:'Email: ',p:'Mobile: ',t:'Project type: ',d:'\n\nProject details:\n',na:'not provided'}:{n:'الاسم: ',e:'البريد: ',p:'الجوال: ',t:'نوع المشروع: ',d:'\n\nتفاصيل المشروع: ',na:'غير مذكور'};
+    var body=L.n+g('f-name')+'\n'+L.e+g('f-email')+'\n'+L.p+(g('f-phone')||L.na)+'\n'+L.t+g('f-type')+L.d+g('f-msg');
+    var subject=(EN?'Project request — ':'طلب مشروع — ')+g('f-type');
     var mb=document.getElementById('mailfallback');
     if(mb){ mb.href='mailto:bunyancompany8@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body); }
     var fw=document.getElementById('mailfallbackwrap'); if(fw){ fw.hidden=false; }
