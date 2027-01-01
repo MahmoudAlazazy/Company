@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{var l=localStorage.getItem("bunyan-lang")||"en";document.documentElement.lang=l;document.documentElement.dir=(l==="ar"?"rtl":"ltr");}catch(e){}</script>
 <!-- SEO:START -->
 <title>شركة برمجة وتطوير تطبيقات وأنظمة في مصر | بنيان</title>
 <meta name="description" content="بنيان شركة برمجة مصرية تبني تطبيقات الجوال وأنظمة الويب والمتاجر الإلكترونية، من التحليل والتصميم إلى الإطلاق والدعم بعد التسليم. اطلب عرض سعر مكتوبًا يوضح نطاق العمل ومراحل التنفيذ.">
@@ -425,8 +426,23 @@ a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
 @media (max-width:600px){.projrail,.svcrow,.qrail{-webkit-mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent)}}
 
 /* رابط التخطي: مخفي بصريًا حتى يُركَّز عليه بالكيبورد */
-.skip-link{position:absolute;right:-9999px;top:0;z-index:9999;background:#0B3122;color:#fff;padding:10px 16px;border-radius:0 0 8px 8px;font-weight:700;font-size:15px}
-.skip-link:focus{right:50%;transform:translateX(50%)}
+.skip-link{position:absolute;inset-inline-start:-9999px;top:0;z-index:9999;background:#0B3122;color:#fff;padding:10px 16px;border-radius:0 0 8px 8px;font-weight:700;font-size:15px}
+.skip-link:focus{inset-inline-start:0;border-radius:0 0 8px 0}
+
+/* زر تبديل اللغة + ضبط الاتجاه في الوضع الإنجليزي */
+.lang-btn{display:inline-flex;align-items:center;justify-content:center;height:40px;min-width:46px;padding:0 12px;border:1px solid var(--line);background:#fff;border-radius:10px;font-weight:700;font-size:13.5px;color:var(--green-900);cursor:pointer;font-family:inherit;margin-inline-start:10px;transition:border-color .2s,color .2s}
+.lang-btn:hover{border-color:var(--gold);color:var(--gold-700,#8A6A16)}
+html[dir=ltr] body{text-align:left}
+html[dir=ltr] .svctrack>.card{direction:ltr;text-align:left}
+html[dir=ltr] .quickbar .lbl{border-left:0;border-right:1px solid var(--line);margin-left:0;margin-right:6px;padding:0 4px 0 12px}
+html[dir=ltr] .step:after{left:auto;right:-16px;transform:rotate(135deg)}
+
+/* إصلاحات اتجاه إنجليزي (LTR) */
+html[dir=ltr] .brand .b-ar,html[dir=ltr] .brand .bdiv{display:none}
+html[dir=ltr] .phone a{white-space:nowrap}
+html[dir=ltr] .nav .hend .btn{white-space:nowrap}
+html[dir=ltr] .qwho{letter-spacing:0}
+html[dir=ltr] .crumbs span{display:inline-block;transform:scaleX(-1)}
 </style>
 </head>
 <body>
@@ -437,7 +453,7 @@ a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
     <div class="brand">
       <span class="mark"><img alt="بنيان" width="46" height="46" src="assets/brand/icon.png" alt="Bunyan" style="width:100%;height:100%;object-fit:contain;display:block" decoding="async"></span>
       <span class="bdiv"></span>
-      <span class="btxt"><span class="b-en">Bunyan</span><span class="b-ar">بُنْيَان</span></span>
+      <span class="btxt"><span class="b-en">Bunyan</span><span class="b-ar" data-i18n-skip>بُنْيَان</span></span>
     </div>
     <nav aria-label="التنقل الرئيسي">
       <ul>
@@ -452,6 +468,7 @@ a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
     </nav>
     <div class="spacer"></div>
     <div class="hend">
+    <button class="lang-btn" id="langBtn" type="button" aria-label="تغيير اللغة">عربي</button>
     <div class="phone">
       <svg class="ico" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
       <a href="tel:+201552681044">+20 15 5268 1044</a>
@@ -904,5 +921,6 @@ t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')pause()}
 t.addEventListener('focusin',pause);t.addEventListener('focusout',resume);
 })();
 </script>
+<script src="assets/js/i18n.js"></script>
 </body>
 </html>
