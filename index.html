@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- SEO:START -->
 <title>شركة برمجة وتطوير تطبيقات وأنظمة في مصر | بنيان</title>
 <meta name="description" content="بنيان شركة برمجة مصرية تبني تطبيقات الجوال وأنظمة الويب والمتاجر الإلكترونية، من التحليل والتصميم إلى الإطلاق والدعم بعد التسليم. اطلب عرض سعر مكتوبًا يوضح نطاق العمل ومراحل التنفيذ.">
@@ -230,13 +231,17 @@ section{position:relative}
 @media (prefers-reduced-motion:reduce){.projrail{overflow-x:auto}.projt{animation:none}}
 /* testimonials */
 .quotes{background:var(--band)}
-.qtrack{display:flex;gap:22px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:6px 2px 20px;scrollbar-width:thin;scrollbar-color:#DCD5C2 transparent}
+.qrail{overflow:hidden;padding:6px 2px 10px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 110px,#000 calc(100% - 110px),transparent);mask-image:linear-gradient(90deg,transparent,#000 110px,#000 calc(100% - 110px),transparent)}
+.qtrack{display:flex;gap:24px;width:max-content;animation:qloop 110s linear infinite;will-change:transform}
+.qset{display:flex;gap:24px}
+.qrail:hover .qtrack,.qrail:focus-within .qtrack,.qrail.is-paused .qtrack{animation-play-state:paused}
+@keyframes qloop{from{transform:translateX(0)}to{transform:translateX(calc(50% + 12px))}}
+@media (prefers-reduced-motion:reduce){.qrail{overflow-x:auto}.qtrack{animation:none}}
 .qtrack::-webkit-scrollbar{height:8px}
 .qtrack::-webkit-scrollbar-track{background:#F4F0E4;border-radius:8px}
 .qtrack::-webkit-scrollbar-thumb{background:#DCD5C2;border-radius:8px}
 .quote p{margin-bottom:22px}
-.quote{position:relative;flex:0 0 348px;scroll-snap-align:start;background:var(--cream);border:1px solid #F1EDE1;border-radius:var(--radius);padding:34px 28px 28px;display:flex;flex-direction:column}
-.quote .badge-sample{position:absolute;top:14px;left:16px;font-size:11px;font-weight:600;color:#8A7A55;background:#F4EFDF;border:1px solid #E5DCC3;border-radius:20px;padding:4px 11px;letter-spacing:.2px}
+.quote{position:relative;flex:0 0 348px;background:var(--cream);border:1px solid #F1EDE1;border-radius:var(--radius);padding:34px 28px 28px;display:flex;flex-direction:column}
 .quote p{font-size:15px;color:#33473F;line-height:1.95;min-height:118px}
 .qph{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:18px;border-top:1px solid #E9E3D2}
 .qph .av{width:42px;height:42px;border-radius:50%;background:#EFEADB;flex:0 0 auto}
@@ -373,7 +378,7 @@ html{overflow-x:clip}
   .sec-head p,.why p.lead{font-size:15.5px}
   .why .photo img{height:320px}
   .stat-float{position:static;margin-top:16px;border-radius:12px}
-  .quote{flex:0 0 86%}
+  .quote{flex:0 0 320px}
   .fgrid{grid-template-columns:1fr;gap:30px}
   .copy{flex-direction:column;gap:8px;text-align:center}
   .quickbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px}
@@ -392,7 +397,7 @@ html{overflow-x:clip}
   .brand .mark{width:40px;height:40px}
   .brand .b-en{font-size:17px}
   .brand .b-ar{font-size:12px}
-  .quote{flex:0 0 92%}
+  .quote{flex:0 0 280px}
 }
 a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
 /* services marquee */
@@ -415,7 +420,7 @@ a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
 .cta h2{font-size:40px}
 .q{border-radius:16px}
 @media (max-width:860px){.sec,.why,.cta,.projects{padding:60px 0}}
-@media (max-width:600px){.projrail,.svcrow{-webkit-mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent)}}
+@media (max-width:600px){.projrail,.svcrow,.qrail{-webkit-mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent)}}
 </style>
 </head>
 <body>
@@ -751,15 +756,15 @@ a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
       <h2>ماذا يقول عملاؤنا</h2>
       <p class="qhint">البطاقات الحالية نماذج لتوضيح شكل القسم وحجمه فقط، وستُستبدل بآراء عملاء حقيقية قبل النشر.</p>
     </div>
-    <div class="qtrack" id="qtrack" aria-label="آراء العملاء"></div>
+    <div class="qrail"><div class="qtrack" id="qtrack" aria-label="آراء العملاء"></div></div>
   </div>
 </section>
 
 <script>
 /* TODO — استبدال الآراء التجريبية بآراء عملاء حقيقية قبل النشر.
    كل عنصر في المصفوفة يُنشئ بطاقة.
-   isSample: true  -> تظهر شارة «نموذج» على البطاقة.
-   isSample: false -> تُحذف الشارة تلقائيًا (عند إضافة رأي عميل حقيقي). */
+   isSample: true  -> بيانات كاتب الرأي تُعرض كخطوط بديلة بدل الاسم.
+   isSample: false -> يُعرض الاسم والمسمى الوظيفي (author / role). */
 const REVIEWS = [
   { id: 1, topic: 'الالتزام بالمواعيد', isSample: true, text: 'اتفقنا على جدول تسليم من اليوم الأول، وسُلّمت كل مرحلة في وقتها دون تأخير. وكان الفريق يبلغنا بأي تغيير قبل حدوثه، وهذا ما جعل التعامل معهم مريحًا.' },
   { id: 2, topic: 'جودة الكود', isSample: true, text: 'الكود الذي استلمناه منظم ومقسّم بشكل صحيح، وأي مطور جديد يستطيع البناء عليه دون أن يضيع. حتى الملاحظات مكتوبة، وهذا ما لم نجده في تجاربنا السابقة.' },
@@ -775,13 +780,18 @@ const REVIEWS = [
 (function renderReviews(){
   const track = document.getElementById('qtrack');
   if(!track) return;
-  track.innerHTML = REVIEWS.map(function(r){
-    const badge = r.isSample ? '<span class="badge-sample">نموذج</span>' : '';
+  const cards = REVIEWS.map(function(r){
     const who = r.isSample
       ? '<div class="qph"><div class="av"></div><div class="lines"><div class="l1"></div><div class="l2"></div></div></div>'
       : '<div class="qph"><div class="av" style="background:var(--mint)"></div><div class="lines"><b style="font-size:14.5px">'+(r.author||'')+'</b><small style="font-size:12.5px;color:var(--gray)">'+(r.role||'')+'</small></div></div>';
-    return '<article class="quote">'+badge+'<p>'+r.text+'</p>'+who+'</article>';
+    return '<article class="quote"><p>'+r.text+'</p>'+who+'</article>';
   }).join('');
+  // مجموعتان متطابقتان: الثانية مخفية عن قارئ الشاشة، لتكون اللفة متصلة بلا فجوة
+  track.innerHTML = '<div class="qset">'+cards+'</div><div class="qset" aria-hidden="true">'+cards+'</div>';
+  // إيقاف مؤقت باللمس على الموبايل (لا يوجد hover)، ويكمل بعد رفع الإصبع
+  const rail = track.parentElement;
+  ['touchstart','pointerdown'].forEach(function(e){ rail.addEventListener(e, function(){ rail.classList.add('is-paused'); }, {passive:true}); });
+  ['touchend','touchcancel','pointerup','pointerleave'].forEach(function(e){ rail.addEventListener(e, function(){ rail.classList.remove('is-paused'); }, {passive:true}); });
 })();
 </script>
 
@@ -865,7 +875,7 @@ const REVIEWS = [
       </div>
     </div>
     <div class="copy">
-      <span>© 2027 بنيان للحلول التقنية. جميع الحقوق محفوظة.</span>
+      <span>© 2024 بنيان للحلول التقنية. جميع الحقوق محفوظة.</span>
       <span>سياسة الخصوصية · الشروط والأحكام</span>
     </div>
   </div>
