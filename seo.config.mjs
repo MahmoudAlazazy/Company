@@ -17,7 +17,7 @@ export const site = {
   // قيم مؤقتة — تتحول من العميل قبل النشر
   contact: {
     telephone: '+201552681044',   // رقم التواصل (واتساب) الذي أرسله العميل
-    email: '',       // placeholder:true — مثال مؤقت في الصفحة: hello@bunyan.sa
+    email: 'bunyancompany8@gmail.com',   // البريد الذي أرسله العميل
     address: '',     // placeholder:true — مثال مؤقت في الصفحة: الرياض
     city: '',        // placeholder:true
     country: 'SA'
