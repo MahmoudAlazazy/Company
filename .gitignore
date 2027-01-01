@@ -1,0 +1,30 @@
+# الاعتماديات
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# مخرجات البناء والمؤقتات
+dist/
+build/
+out/
+.cache/
+.tmp/
+*.log
+
+# الأسرار والمفاتيح — لا تُرفع أبدًا
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.keystore
+secrets/
+*.secret
+
+# ملفات النظام والمحرر
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
