@@ -369,16 +369,17 @@ footer a:hover{color:var(--gold-200)}
 .wgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
 .wcard{background:#fff;border:1px solid #EDF1EE;border-radius:18px;overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:.25s}
 .wcard:hover{box-shadow:0 24px 46px -26px rgba(11,49,34,.35);transform:translateY(-3px)}
-.wimg{position:relative;background:linear-gradient(160deg,var(--green-900),#123F2E);height:230px;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.wimg img{height:100%;width:auto;max-width:100%;object-fit:contain}
-.wbadge{position:absolute;top:12px;inset-inline-start:12px;font-size:11px;font-weight:600;color:#8A7A55;background:#F4EFDF;border:1px solid #E5DCC3;border-radius:20px;padding:4px 11px}
+.wimg{position:relative;background:#E8EFEC;aspect-ratio:1200/975;overflow:hidden}
+.wimg .shot{width:100%;height:100%;object-fit:cover;display:block}
+.wbadge{position:absolute;z-index:3;top:12px;inset-inline-start:12px;font-size:11.5px;font-weight:700;color:#0A594B;background:#FFFCF2;border:1px solid rgba(11,49,34,.14);border-radius:20px;padding:5px 12px;box-shadow:0 8px 18px rgba(0,0,0,.22)}
+
 .wbody{padding:24px 24px 28px;display:flex;flex-direction:column;gap:12px;flex:1}
 .wbody h3{font-size:19px}
 .wbody p{font-size:14.5px;color:var(--body);line-height:1.9}
 .wbody .tags{margin-bottom:0}
 .wcard.is-hidden{display:none}
 @media (max-width:1024px){.wgrid{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:768px){.wgrid{grid-template-columns:1fr}.wimg{height:200px}.filters{margin-bottom:28px}}
+@media (max-width:768px){.wgrid{grid-template-columns:1fr}.wimg{height:auto}.filters{margin-bottom:28px}}
 a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
 </style>
 <style>
@@ -558,69 +559,99 @@ html{overflow-x:clip}
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">أعمالنا</div>
-      <h2>أنواع المشاريع التي نعمل عليها</h2>
-      <p>ستة نماذج تغطي ما نبنيه عادةً: تطبيقات الجوال، الأنظمة ولوحات التحكم، المتاجر، الأتمتة، التصميم، والنمو.</p>
+      <h2>مشاريع نفّذناها</h2>
+      <p>تطبيقات ومنصات بنيناها لعملاء ولمشاريعنا الخاصة: متاجر، وتطبيقات خدمية، وأنظمة إدارة، ومواقع عقارية.</p>
     </div>
     <div class="filters" role="group" aria-label="تصفية المشاريع">
         <button type="button" data-filter="all" class="is-on">الكل</button>
         <button type="button" data-filter="mobile" class="">تطبيقات</button>
-        <button type="button" data-filter="systems" class="">أنظمة</button>
         <button type="button" data-filter="store" class="">متاجر</button>
-        <button type="button" data-filter="automation" class="">أتمتة</button>
-        <button type="button" data-filter="design" class="">تصميم</button>
-        <button type="button" data-filter="marketing" class="">تسويق</button>
+        <button type="button" data-filter="realestate" class="">عقاري</button>
+        <button type="button" data-filter="jobs" class="">توظيف</button>
+        <button type="button" data-filter="systems" class="">أنظمة</button>
     </div>
-    <div class="wgrid" id="wgrid">
+        <div class="wgrid" id="wgrid">
+      <article class="wcard" data-cat="store mobile">
+        <div class="wimg"><img class="shot" src="assets/img/projects/treno.webp" alt="شاشة المتجر في تطبيق Treno" loading="eager"></div>
+        <div class="wbody">
+          <div class="tags"><span class="tag">متاجر</span><span class="tag">تطبيقات</span></div>
+          <h3>Treno — تطبيق تسوّق الأزياء</h3>
+          <p>يجمع التطبيق متاجر أزياء متعددة في واجهة واحدة، يتصفح فيها العميل الأقسام والمنتجات ويضيف إلى السلة ويدفع إلكترونيًا.</p>
+        </div>
+      </article>
+      <article class="wcard" data-cat="store mobile">
+        <div class="wimg"><img class="shot" src="assets/img/projects/treno-vendor.webp" alt="شاشة الدخول في تطبيق Treno Vendor" loading="eager"></div>
+        <div class="wbody">
+          <div class="tags"><span class="tag">متاجر</span><span class="tag">تطبيقات</span></div>
+          <h3>Treno Vendor — تطبيق التجار</h3>
+          <p>يدير صاحب المتجر منتجاته ومخزونه من التطبيق، ويتابع الطلبات الواردة ويحدّث حالة كل طلب دون الحاجة إلى جهاز حاسب.</p>
+        </div>
+      </article>
+      <article class="wcard" data-cat="realestate mobile">
+        <div class="wimg"><span class="wbadge client">لعميل</span><img class="shot" src="assets/img/projects/osus-realestate.webp" alt="شاشة تطبيق أسس العقاري" loading="eager"></div>
+        <div class="wbody">
+          <div class="tags"><span class="tag">عقاري</span><span class="tag">تطبيقات</span></div>
+          <h3>أسس العقاري (OSUS Real Estate)</h3>
+          <p>يعرض التطبيق الوحدات العقارية على الخريطة مع تفاصيلها، ويمكّن المكتب من إدارة وحداته، ويتيح للباحث التواصل معه داخل التطبيق.</p>
+        </div>
+      </article>
+      <article class="wcard" data-cat="jobs mobile">
+        <div class="wimg"><span class="wbadge client">لعميل</span><img class="shot" src="assets/img/projects/osus-jobs.webp" alt="أسس للتوظيف" loading="eager"></div>
+        <div class="wbody">
+          <div class="tags"><span class="tag">توظيف</span><span class="tag">تطبيقات</span></div>
+          <h3>أسس للتوظيف (OSUS Jobs)</h3>
+          <p>منصة توظيف تربط الباحث عن عمل بأصحاب العمل، من نشر الوظيفة والتقديم عليها إلى المحادثة المباشرة والإشعارات والاشتراكات.</p>
+        </div>
+      </article>
       <article class="wcard" data-cat="mobile">
-        <div class="wimg"><span class="wbadge">نموذج</span><img src="assets/img/svc/mobile.svg" alt="واجهة تطبيق جوال على شاشة هاتف" width="300" height="460" loading="lazy" decoding="async"></div>
+        <div class="wimg"><img class="shot" src="assets/img/projects/mohtadi.webp" alt="شاشة المصحف في تطبيق مهتدي" loading="eager"></div>
         <div class="wbody">
-          <div class="tags"><span class="tag">تطبيقات</span><span class="tag">iOS · Android</span></div>
-          <h3>تطبيق جوال متعدد الخدمات</h3>
-          <p>تطبيق يجمع أكثر من خدمة في واجهة واحدة، مع تسجيل دخول موحّد وإشعارات ودفع داخل التطبيق.</p>
+          <div class="tags"><span class="tag">تطبيقات</span></div>
+          <h3>مهتدي (Mohtadi)</h3>
+          <p>تطبيق إسلامي يجمع المصحف والتلاوات والأذكار ومواقيت الصلاة والقبلة والسبحة في واجهة واحدة، ويعمل دون اتصال في أغلب شاشاته.</p>
         </div>
       </article>
-      <article class="wcard" data-cat="systems">
-        <div class="wimg"><span class="wbadge">نموذج</span><img src="assets/img/svc/webapp.svg" alt="لوحة تحكم على نافذة متصفح مع رسوم بيانية" width="300" height="460" loading="lazy" decoding="async"></div>
+      <article class="wcard" data-cat="mobile">
+        <div class="wimg"><span class="wbadge client">لعميل</span><img class="shot" src="assets/img/projects/aoun.webp" alt="بطاقة تطبيق عون المعلم" loading="eager"></div>
         <div class="wbody">
-          <div class="tags"><span class="tag">أنظمة</span><span class="tag">Web App</span></div>
-          <h3>لوحة تحكم لإدارة العمليات</h3>
-          <p>لوحة إدارة بصلاحيات وأدوار وتقارير، متكاملة مع الأنظمة القائمة عبر API بدل الاعتماد على ملفات متفرقة.</p>
+          <div class="tags"><span class="tag">تطبيقات</span><span class="tag">تعليم</span></div>
+          <h3>عون المعلم (Awn Al-Mu'allim)</h3>
+          <p>تطبيق تعليمي ينظّم تفاعل المعلم مع طلابه ويتابع تقدمهم الدراسي من مكان واحد بدل المتابعة الورقية.</p>
         </div>
       </article>
-      <article class="wcard" data-cat="store">
-        <div class="wimg"><span class="wbadge">نموذج</span><img src="assets/img/svc/store.svg" alt="واجهة متجر إلكتروني بمنتجات وسلة شراء" width="300" height="460" loading="lazy" decoding="async"></div>
+      <article class="wcard" data-cat="mobile">
+        <div class="wimg"><img class="shot" src="assets/img/projects/streamix.webp" alt="شاشة الأفلام في تطبيق Streamix" loading="eager"></div>
         <div class="wbody">
-          <div class="tags"><span class="tag">متاجر</span><span class="tag">E-commerce</span></div>
-          <h3>متجر إلكتروني متكامل</h3>
-          <p>متجر مربوط ببوابة دفع وشركات شحن وإدارة مخزون، مع لوحة تحكم لإدارة المنتجات والطلبات.</p>
+          <div class="tags"><span class="tag">تطبيقات</span></div>
+          <h3>Streamix — اكتشاف الأفلام</h3>
+          <p>يعرض التطبيق الأفلام وتقييماتها وأقسامها، ويتيح البحث عنها وحفظ ما يريد المستخدم مشاهدته لاحقًا.</p>
         </div>
       </article>
-      <article class="wcard" data-cat="automation">
-        <div class="wimg"><span class="wbadge">نموذج</span><img src="assets/img/svc/automation.svg" alt="مخطط أتمتة يربط خطوات العمل ببعضها" width="300" height="460" loading="lazy" decoding="async"></div>
+      <article class="wcard" data-cat="mobile systems">
+        <div class="wimg"><img class="shot" src="assets/img/projects/fitclub.webp" alt="شاشة المدرب في تطبيق FIT CLUB" loading="eager"></div>
         <div class="wbody">
-          <div class="tags"><span class="tag">أتمتة</span></div>
-          <h3>أتمتة سير عمل داخلي</h3>
-          <p>ربط خطوات متكررة في سلسلة تلقائية واحدة، مع سجل تشغيل واضح لمتابعة كل خطوة ومعالجة الأخطاء.</p>
+          <div class="tags"><span class="tag">تطبيقات</span><span class="tag">أنظمة</span></div>
+          <h3>FIT CLUB — منصة اللياقة</h3>
+          <p>منصة بثلاث واجهات: تطبيق للمتدرب وتطبيق للمدرب ولوحة إدارة، تشترك في واجهة برمجية واحدة للخطط والاشتراكات والمحادثات.</p>
         </div>
       </article>
-      <article class="wcard" data-cat="design">
-        <div class="wimg"><span class="wbadge">نموذج</span><img src="assets/img/svc/design.svg" alt="شاشات واجهات ووايرفريم ولوحة ألوان" width="300" height="460" loading="lazy" decoding="async"></div>
+      <article class="wcard" data-cat="mobile">
+        <div class="wimg"><img class="shot" src="assets/img/projects/madar-food.webp" alt="شاشة الرئيسية في تطبيق مدار فود" loading="eager"></div>
         <div class="wbody">
-          <div class="tags"><span class="tag">تصميم</span><span class="tag">UX/UI</span></div>
-          <h3>نظام تصميم وهوية بصرية</h3>
-          <p>هوية كاملة ونظام تصميم بمكوّنات موحّدة، يستطيع أي مطور البناء عليه دون اجتهاد في التفاصيل.</p>
+          <div class="tags"><span class="tag">تطبيقات</span></div>
+          <h3>مدار فود (Madar Food) — توصيل الطعام</h3>
+          <p>تطبيق توصيل طعام يتصفح فيه العميل المطاعم والأطباق، ويبني سلته، ويكمل الطلب ويتابع حالته، متصلًا بواجهة برمجية تخدم المطاعم والطلبات والحسابات.</p>
         </div>
       </article>
-      <article class="wcard" data-cat="marketing">
-        <div class="wimg"><span class="wbadge">نموذج</span><img src="assets/img/svc/seo.svg" alt="نتائج بحث مع مؤشرات أداء وحملات" width="300" height="460" loading="lazy" decoding="async"></div>
+      <article class="wcard" data-cat="mobile">
+        <div class="wimg"><img class="shot" src="assets/img/projects/bustrack.webp" alt="بطاقة تطبيق توصيلة" loading="eager"></div>
         <div class="wbody">
-          <div class="tags"><span class="tag">تسويق</span><span class="tag">SEO</span></div>
-          <h3>ظهور في محركات البحث</h3>
-          <p>تهيئة تقنية ومحتوى وصفحات هبوط، مع قياس مستمر للزيارات والتحويل وتحسين مبني على البيانات.</p>
+          <div class="tags"><span class="tag">تطبيقات</span></div>
+          <h3>توصيلة (BusTrack) — تتبع الحافلات</h3>
+          <p>يتابع الطالب والموظف موقع حافلة الجامعة على الخريطة وخط سيرها، ويشارك السائق موقعه المباشر مع إدارة النقل.</p>
         </div>
       </article>
     </div>
-    <div class="note-band">البطاقات أعلاه نماذج توضيحية وليست مشاريع منفَّذة، ولا تحتوي أي أسماء عملاء أو أرقام. تُستبدل بمشاريع حقيقية وصورها وبياناتها بعد موافقة العميل على نشرها.</div>
   </div>
 </section>
 
@@ -708,7 +739,8 @@ html{overflow-x:clip}
       b.classList.add('is-on');
       var f=b.getAttribute('data-filter');
       cards.forEach(function(c){
-        c.classList.toggle('is-hidden', f!=='all' && c.getAttribute('data-cat')!==f);
+        var cats=(c.getAttribute('data-cat')||'').split(/\s+/);
+        c.classList.toggle('is-hidden', f!=='all' && cats.indexOf(f)===-1);
       });
     });
   });
