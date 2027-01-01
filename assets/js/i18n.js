@@ -302,7 +302,6 @@
 "ننشر المشروع على الاستضافة والمتاجر، ونتابع التشغيل بعد الإطلاق.": "We deploy the project to hosting and the stores, and follow operation after launch.",
 "آراء العملاء": "Client reviews",
 "ماذا يقول عملاؤنا": "What our clients say",
-"البطاقات الحالية نماذج لتوضيح شكل القسم وحجمه فقط، وستُستبدل بآراء عملاء حقيقية قبل النشر.": "The current cards are samples to show the shape and size of this section only, and will be replaced with real client reviews before publishing.",
 "تختلف المدة حسب حجم المشروع وعدد الشاشات والتكاملات. يتم تقدير المدة كتابيًا بعد تحديد نطاق العمل، ونتفق على جدول تسليم واضح قبل البدء.": "The duration depends on the size of the project and the number of screens and integrations. It is estimated in writing after the scope is defined, and we agree a clear delivery schedule before we start.",
 "يُحدَّد السعر بعد كتابة نطاق العمل، ويُسلَّم عرض سعر مكتوب يوضح بنود العمل ومراحل الدفع، دون أي مبالغ مفاجئة لاحقًا.": "The price is set after the scope is written, and delivered as a written quote showing the work items and payment stages, with no surprise amounts later.",
 "نعم، تستلم الكود المصدري كاملًا مع الملكية والتوثيق الفني بعد اكتمال المشروع وسداد المستحقات المتفق عليها في العقد.": "Yes. You receive the full source code with ownership and technical documentation once the project is complete and the agreed payments are settled.",
@@ -431,7 +430,8 @@
 "شاشة الأفلام في تطبيق Streamix": "The movies screen in the Streamix app",
 "شاشات تطبيق مدار فود: الرئيسية وتفاصيل المنتج وإتمام الطلب": "Madar Food app screens: home, product details and checkout",
 "شاشتا تطبيق توصيلة: تفاصيل الأتوبيس للراكب وطلبات السائق": "Two Tawseela app screens: bus details for the rider and driver requests",
-"لوحة تحكم نظام إدارة علاقات العملاء والوحدات العقارية": "Dashboard of the real estate CRM and units system"
+"لوحة تحكم نظام إدارة علاقات العملاء والوحدات العقارية": "Dashboard of the real estate CRM and units system",
+"آراء عملاء اشتغلنا معاهم على مشاريع حقيقية": "What our clients say about working with us"
 };
   var META = {
 "404.html": {
