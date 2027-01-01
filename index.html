@@ -85,22 +85,6 @@
 </script>
 <!-- SEO:END -->
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Alexandria:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -193,19 +177,6 @@ section{position:relative}
 .card .more span{transition:.2s}
 
 /* why us */
-.clients{background:#fff;padding:80px 0}
-.dummy-badge{display:table;margin:0 auto 22px;font-size:11.5px;font-weight:600;color:#6F7A74;background:#F3F4F2;border:1px solid #E7EAE6;border-radius:20px;padding:4px 12px;letter-spacing:.2px}
-.partners-h{font-size:36px;font-weight:800;text-align:center;color:var(--green-900);margin:0 0 44px;letter-spacing:.2px}
-.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 40px;max-width:1080px;margin:0 auto}
-.pcell{height:104px;display:flex;align-items:center;justify-content:center}
-.pcell svg{width:150px;height:auto;display:block}
-.acc{background:linear-gradient(180deg,#F7FAF8 0%,#FBFCFB 100%);padding:58px 0 66px}
-.acc-h{display:flex;align-items:center;justify-content:center;gap:9px;font-size:15.5px;font-weight:600;color:#33473F;margin-bottom:28px}
-.accrow{display:flex;gap:18px;justify-content:center}
-.accpill{flex:1 1 0;max-width:290px;min-width:0;height:76px;border:1px solid #EDF2EF;border-radius:40px;background:#fff;box-shadow:0 10px 24px -16px rgba(11,49,34,.45);display:flex;align-items:center;justify-content:center;gap:14px}
-@media (max-width:1024px){.pgrid{max-width:820px;gap:26px 30px}.pcell{height:92px}.pcell svg{width:132px}}
-@media (max-width:860px){.partners-h{font-size:28px;margin-bottom:32px}.clients{padding:60px 0}.acc{padding:44px 0 52px}}
-@media (max-width:560px){.pgrid{gap:18px 14px}.pcell{height:72px}.pcell svg{width:104px}.accrow{flex-wrap:wrap}.accpill{flex:0 0 auto;width:100%;max-width:330px}}
 .why{background:var(--green-900);color:#fff;padding:96px 0}
 .why .split{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
 .why h2{font-size:40px;margin:16px 0 20px;letter-spacing:-.6px}
@@ -241,7 +212,7 @@ section{position:relative}
 .proj h4{font-size:18px;margin-bottom:8px}
 .proj p{font-size:14px;color:var(--body);line-height:1.85}
 
-.projrail{overflow:hidden;padding-block:6px 10px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 56px,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,transparent,#000 56px,#000 calc(100% - 56px),transparent)}
+.projrail{overflow:hidden;padding-block:6px 10px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 110px,#000 calc(100% - 110px),transparent);mask-image:linear-gradient(90deg,transparent,#000 110px,#000 calc(100% - 110px),transparent)}
 .projt{display:flex;gap:24px;width:max-content;animation:projloop 70s linear infinite;will-change:transform}
 .projt:hover,.projt:focus-within{animation-play-state:paused}
 @keyframes projloop{from{transform:translateX(0)}to{transform:translateX(calc(50% + 12px))}}
@@ -249,15 +220,16 @@ section{position:relative}
 @keyframes projloop{from{transform:translateX(0)}to{transform:translateX(calc(50% + 9px))}}}
 @media (prefers-reduced-motion:reduce){.projrail{overflow-x:auto}.projt{animation:none}}
 /* testimonials */
-.quotes{background:#fff}
+.quotes{background:var(--band)}
 .qtrack{display:flex;gap:22px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:6px 2px 20px;scrollbar-width:thin;scrollbar-color:#DCD5C2 transparent}
 .qtrack::-webkit-scrollbar{height:8px}
 .qtrack::-webkit-scrollbar-track{background:#F4F0E4;border-radius:8px}
 .qtrack::-webkit-scrollbar-thumb{background:#DCD5C2;border-radius:8px}
+.quote p{margin-bottom:22px}
 .quote{position:relative;flex:0 0 348px;scroll-snap-align:start;background:var(--cream);border:1px solid #F1EDE1;border-radius:var(--radius);padding:34px 28px 28px;display:flex;flex-direction:column}
 .quote .badge-sample{position:absolute;top:14px;left:16px;font-size:11px;font-weight:600;color:#8A7A55;background:#F4EFDF;border:1px solid #E5DCC3;border-radius:20px;padding:4px 11px;letter-spacing:.2px}
 .quote p{font-size:15px;color:#33473F;line-height:1.95;min-height:118px}
-.qph{display:flex;align-items:center;gap:12px;margin-top:22px;padding-top:18px;border-top:1px solid #E9E3D2}
+.qph{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:18px;border-top:1px solid #E9E3D2}
 .qph .av{width:42px;height:42px;border-radius:50%;background:#EFEADB;flex:0 0 auto}
 .qph .lines{flex:1;display:flex;flex-direction:column;gap:8px}
 .qph .l1{height:9px;width:52%;background:#EFEADB;border-radius:6px}
@@ -329,9 +301,8 @@ footer a:hover{color:var(--gold-200)}
 .btn-gold{background:linear-gradient(180deg,#F2CE72,#E1B33A 55%,#CFA02A);box-shadow:0 10px 22px -12px rgba(225,179,58,.95);border:1px solid rgba(255,255,255,.22)}
 .btn-outline{border-color:rgba(255,255,255,.45)}
 .stat-float{border:1px solid rgba(255,255,255,.65);box-shadow:0 20px 40px -24px rgba(0,0,0,.5)}
-.quickbar{box-shadow:0 20px 44px -22px rgba(11,49,34,.45);border:1px solid #EAEFEA}
+.quickbar{box-shadow:0 20px 44px -22px rgba(11,49,34,.45);border:1px solid #EAEFEA;margin-bottom:44px}
 .sec-head .rule{width:70px;height:2px;background:linear-gradient(90deg,transparent,#E1B33A,transparent);margin:14px auto 18px;border-radius:0}
-
 
 /* ================= responsive ================= */
 html{overflow-x:clip}
@@ -416,13 +387,26 @@ html{overflow-x:clip}
 }
 a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
 /* services marquee */
-.svcrow{overflow:hidden;position:relative;padding:6px 0 10px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.svcrow{overflow:hidden;position:relative;padding:6px 0 10px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 110px,#000 calc(100% - 110px),transparent);mask-image:linear-gradient(90deg,transparent,#000 110px,#000 calc(100% - 110px),transparent)}
 .svctrack{display:flex;width:max-content;direction:ltr;animation:svcSlide 78s linear infinite;will-change:transform}
 .svctrack>.card{flex:0 0 372px;max-width:372px;margin-right:26px;direction:rtl;text-align:right}
 .svcrow:hover .svctrack,.svctrack.is-paused{animation-play-state:paused}
 @keyframes svcSlide{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
 @media (prefers-reduced-motion:reduce){.svctrack{animation:none;overflow-x:auto}}
 @media (max-width:768px){.svctrack>.card{flex-basis:300px;max-width:300px}}
+
+/* ---------- vertical rhythm & spacing consistency ---------- */
+.sec{padding:96px 0}
+.projects{padding:92px 0 96px}
+.cta{padding:96px 0}
+.steps{gap:24px}
+.qtrack{gap:24px}
+.faq-grid{gap:64px}
+.faq-side h2{font-size:40px;letter-spacing:-.6px}
+.cta h2{font-size:40px}
+.q{border-radius:16px}
+@media (max-width:860px){.sec,.why,.cta,.projects{padding:60px 0}}
+@media (max-width:600px){.projrail,.svcrow{-webkit-mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent)}}
 </style>
 </head>
 <body>
@@ -509,6 +493,86 @@ a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
   <a href="services.html" class="btn btn-green">كل الخدمات</a>
 </div>
 
+<!-- projects -->
+<section class="sec projects" id="projects">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">أعمالنا</div>
+      <div class="rule"></div>
+      <h2>مشاريع نفخر بها</h2>
+      <p>نماذج من أنظمة ومنصات بنيناها لعملائنا في السعودية وخارجها.</p>
+    </div>
+  </div>
+  <div class="projrail">
+    <div class="projt">
+      <div class="proj">
+        <img src="assets/img/projects/fitclub.webp" width="1200" height="975" alt="شاشات تطبيق FIT CLUB: المدربون وخطة التمرين ومتابعة التقدم" loading="lazy">
+        <div class="body">
+          <div class="tags"><span class="tag">تطبيقات</span><span class="tag">أنظمة</span></div>
+          <h4>FIT CLUB — منصة اللياقة</h4>
+          <p>ثلاث واجهات تعمل على قاعدة واحدة: تطبيق للمتدرب يتابع خطته وحصصه، وتطبيق للمدرب يدير عملاءه وجلساته، ولوحة إدارة تراقب الاشتراكات والإيرادات.</p>
+        </div>
+      </div>
+      <div class="proj">
+        <img src="assets/img/projects/treno.webp" width="1200" height="975" alt="تطبيق ترينو للتسوّق: الأقسام والمنتجات والعروض" loading="lazy">
+        <div class="body">
+          <div class="tags"><span class="tag">تطبيقات</span><span class="tag">متاجر</span></div>
+          <h4>ترينو (Treno) — منصة تجارة</h4>
+          <p>تطبيق للعميل يتصفح العروض ويطلب، وتطبيق للتاجر يدير متجره ومخزونه وطلباته، كلاهما متصل بواجهة برمجية واحدة للمتاجر والمنتجات.</p>
+        </div>
+      </div>
+      <div class="proj">
+        <img src="assets/img/projects/diyar.webp" width="1200" height="975" alt="موقع ديار العقاري ولوحة إدارة الموقع" loading="lazy">
+        <div class="body">
+          <div class="tags"><span class="tag">عقاري</span><span class="tag">ويب</span></div>
+          <h4>دِيَار — منصة عقارية</h4>
+          <p>موقع يعرض الوحدات بصورها ويفلتر النتائج بحسب الحي والسعر والمساحة، ولوحة إدارة يحدّث منها المكتب الوحدات والطلبات والمدونة دون تعديل في الكود.</p>
+        </div>
+      </div>
+      <div class="proj">
+        <img src="assets/img/projects/crm.webp" width="1200" height="975" alt="لوحة تحكم نظام إدارة العملاء والصفقات العقارية" loading="lazy">
+        <div class="body">
+          <div class="tags"><span class="tag">أنظمة</span><span class="tag">عقاري</span></div>
+          <h4>CRM العقارات — إدارة العلاقات والصفقات</h4>
+          <p>نظام واحد يجمع العملاء والوحدات العقارية والصفقات والتقارير، فيتابع المكتب كل عميل من أول اتصال حتى إتمام البيع.</p>
+        </div>
+      </div>
+      <div class="proj" aria-hidden="true">
+        <img src="assets/img/projects/fitclub.webp" width="1200" height="975" alt="" loading="lazy">
+        <div class="body">
+          <div class="tags"><span class="tag">تطبيقات</span><span class="tag">أنظمة</span></div>
+          <h4>FIT CLUB — منصة اللياقة</h4>
+          <p>ثلاث واجهات تعمل على قاعدة واحدة: تطبيق للمتدرب يتابع خطته وحصصه، وتطبيق للمدرب يدير عملاءه وجلساته، ولوحة إدارة تراقب الاشتراكات والإيرادات.</p>
+        </div>
+      </div>
+      <div class="proj" aria-hidden="true">
+        <img src="assets/img/projects/treno.webp" width="1200" height="975" alt="" loading="lazy">
+        <div class="body">
+          <div class="tags"><span class="tag">تطبيقات</span><span class="tag">متاجر</span></div>
+          <h4>ترينو (Treno) — منصة تجارة</h4>
+          <p>تطبيق للعميل يتصفح العروض ويطلب، وتطبيق للتاجر يدير متجره ومخزونه وطلباته، كلاهما متصل بواجهة برمجية واحدة للمتاجر والمنتجات.</p>
+        </div>
+      </div>
+      <div class="proj" aria-hidden="true">
+        <img src="assets/img/projects/diyar.webp" width="1200" height="975" alt="" loading="lazy">
+        <div class="body">
+          <div class="tags"><span class="tag">عقاري</span><span class="tag">ويب</span></div>
+          <h4>دِيَار — منصة عقارية</h4>
+          <p>موقع يعرض الوحدات بصورها ويفلتر النتائج بحسب الحي والسعر والمساحة، ولوحة إدارة يحدّث منها المكتب الوحدات والطلبات والمدونة دون تعديل في الكود.</p>
+        </div>
+      </div>
+      <div class="proj" aria-hidden="true">
+        <img src="assets/img/projects/crm.webp" width="1200" height="975" alt="" loading="lazy">
+        <div class="body">
+          <div class="tags"><span class="tag">أنظمة</span><span class="tag">عقاري</span></div>
+          <h4>CRM العقارات — إدارة العلاقات والصفقات</h4>
+          <p>نظام واحد يجمع العملاء والوحدات العقارية والصفقات والتقارير، فيتابع المكتب كل عميل من أول اتصال حتى إتمام البيع.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- services -->
 <section class="sec services">
   <div class="wrap">
@@ -590,37 +654,6 @@ a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
   </div>
 </section>
 
-<!-- clients -->
-<!-- TODO — استبدال الخانات الفارغة بلوجوهات العملاء الحقيقية، واستبدال أشكال الاعتماد بشارات حقيقية عند وصولها -->
-<section class="clients" aria-labelledby="partners-h">
-  <div class="wrap">
-    <span class="dummy-badge">دامي داتا</span>
-    <h2 class="partners-h" id="partners-h">شركاء النجاح</h2>
-    <div class="pgrid">
-      <div class="pcell"><svg width="110" height="40" viewBox="0 0 110 40" fill="none" aria-hidden="true"><circle cx="22" cy="20" r="15" fill="#E9EEEC"/><rect x="48" y="10" width="56" height="10" rx="5" fill="#E9EEEC"/><rect x="48" y="26" width="38" height="7" rx="3.5" fill="#F2F5F3"/></svg></div>
-      <div class="pcell"><svg width="110" height="40" viewBox="0 0 110 40" fill="none" aria-hidden="true"><circle cx="22" cy="20" r="15" fill="#E9EEEC"/><rect x="48" y="10" width="56" height="10" rx="5" fill="#E9EEEC"/><rect x="48" y="26" width="38" height="7" rx="3.5" fill="#F2F5F3"/></svg></div>
-      <div class="pcell"><svg width="110" height="40" viewBox="0 0 110 40" fill="none" aria-hidden="true"><circle cx="22" cy="20" r="15" fill="#E9EEEC"/><rect x="48" y="10" width="56" height="10" rx="5" fill="#E9EEEC"/><rect x="48" y="26" width="38" height="7" rx="3.5" fill="#F2F5F3"/></svg></div>
-      <div class="pcell"><svg width="110" height="40" viewBox="0 0 110 40" fill="none" aria-hidden="true"><circle cx="22" cy="20" r="15" fill="#E9EEEC"/><rect x="48" y="10" width="56" height="10" rx="5" fill="#E9EEEC"/><rect x="48" y="26" width="38" height="7" rx="3.5" fill="#F2F5F3"/></svg></div>
-      <div class="pcell"><svg width="110" height="40" viewBox="0 0 110 40" fill="none" aria-hidden="true"><circle cx="22" cy="20" r="15" fill="#E9EEEC"/><rect x="48" y="10" width="56" height="10" rx="5" fill="#E9EEEC"/><rect x="48" y="26" width="38" height="7" rx="3.5" fill="#F2F5F3"/></svg></div>
-      <div class="pcell"><svg width="110" height="40" viewBox="0 0 110 40" fill="none" aria-hidden="true"><circle cx="22" cy="20" r="15" fill="#E9EEEC"/><rect x="48" y="10" width="56" height="10" rx="5" fill="#E9EEEC"/><rect x="48" y="26" width="38" height="7" rx="3.5" fill="#F2F5F3"/></svg></div>
-      <div class="pcell"><svg width="110" height="40" viewBox="0 0 110 40" fill="none" aria-hidden="true"><circle cx="22" cy="20" r="15" fill="#E9EEEC"/><rect x="48" y="10" width="56" height="10" rx="5" fill="#E9EEEC"/><rect x="48" y="26" width="38" height="7" rx="3.5" fill="#F2F5F3"/></svg></div>
-      <div class="pcell"><svg width="110" height="40" viewBox="0 0 110 40" fill="none" aria-hidden="true"><circle cx="22" cy="20" r="15" fill="#E9EEEC"/><rect x="48" y="10" width="56" height="10" rx="5" fill="#E9EEEC"/><rect x="48" y="26" width="38" height="7" rx="3.5" fill="#F2F5F3"/></svg></div>
-      <div class="pcell"><svg width="110" height="40" viewBox="0 0 110 40" fill="none" aria-hidden="true"><circle cx="22" cy="20" r="15" fill="#E9EEEC"/><rect x="48" y="10" width="56" height="10" rx="5" fill="#E9EEEC"/><rect x="48" y="26" width="38" height="7" rx="3.5" fill="#F2F5F3"/></svg></div>
-    </div>
-  </div>
-  <div class="acc">
-    <div class="wrap">
-      <div class="acc-h"><svg width="20" height="22" viewBox="0 0 20 22" fill="none" aria-hidden="true"><path d="M10 1l8 3v7c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10V4l8-3z" stroke="#0B3122" stroke-width="1.6"/><path d="M6.6 10.6l2.3 2.3 4.5-4.6" stroke="#B08D57" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>اعتمادات وتوثيق</span></div>
-      <div class="accrow">
-        <div class="accpill"><svg width="176" height="30" viewBox="0 0 176 30" fill="none" aria-hidden="true"><circle cx="17" cy="15" r="15" fill="#EDF1EF"/><rect x="44" y="6" width="112" height="9" rx="4.5" fill="#E7ECEA"/><rect x="44" y="19" width="74" height="6" rx="3" fill="#F1F4F2"/></svg></div>
-        <div class="accpill"><svg width="176" height="30" viewBox="0 0 176 30" fill="none" aria-hidden="true"><circle cx="17" cy="15" r="15" fill="#EDF1EF"/><rect x="44" y="6" width="112" height="9" rx="4.5" fill="#E7ECEA"/><rect x="44" y="19" width="74" height="6" rx="3" fill="#F1F4F2"/></svg></div>
-        <div class="accpill"><svg width="176" height="30" viewBox="0 0 176 30" fill="none" aria-hidden="true"><circle cx="17" cy="15" r="15" fill="#EDF1EF"/><rect x="44" y="6" width="112" height="9" rx="4.5" fill="#E7ECEA"/><rect x="44" y="19" width="74" height="6" rx="3" fill="#F1F4F2"/></svg></div>
-        <div class="accpill"><svg width="176" height="30" viewBox="0 0 176 30" fill="none" aria-hidden="true"><circle cx="17" cy="15" r="15" fill="#EDF1EF"/><rect x="44" y="6" width="112" height="9" rx="4.5" fill="#E7ECEA"/><rect x="44" y="19" width="74" height="6" rx="3" fill="#F1F4F2"/></svg></div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- why us -->
 <section class="why">
   <div class="wrap split">
@@ -692,86 +725,6 @@ a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
         <div class="n">4</div>
         <h4>الإطلاق والمتابعة</h4>
         <p>ننشر المشروع على الاستضافة والمتاجر، ونتابع التشغيل بعد الإطلاق.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- projects -->
-<section class="sec projects" id="projects">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="eyebrow">أعمالنا</div>
-      <div class="rule"></div>
-      <h2>مشاريع نفخر بها</h2>
-      <p>نماذج من أنظمة ومنصات بنيناها لعملائنا في السعودية وخارجها.</p>
-    </div>
-  </div>
-  <div class="projrail">
-    <div class="projt">
-      <div class="proj">
-        <img src="assets/img/projects/fitclub.webp" width="1200" height="975" alt="شاشات تطبيق FIT CLUB: المدربون وخطة التمرين ومتابعة التقدم" loading="lazy">
-        <div class="body">
-          <div class="tags"><span class="tag">تطبيقات</span><span class="tag">أنظمة</span></div>
-          <h4>FIT CLUB — منصة اللياقة</h4>
-          <p>ثلاث واجهات تعمل على قاعدة واحدة: تطبيق للمتدرب يتابع خطته وحصصه، وتطبيق للمدرب يدير عملاءه وجلساته، ولوحة إدارة تراقب الاشتراكات والإيرادات.</p>
-        </div>
-      </div>
-      <div class="proj">
-        <img src="assets/img/projects/treno.webp" width="1200" height="975" alt="تطبيق ترينو للتسوّق: الأقسام والمنتجات والعروض" loading="lazy">
-        <div class="body">
-          <div class="tags"><span class="tag">تطبيقات</span><span class="tag">متاجر</span></div>
-          <h4>ترينو (Treno) — منصة تجارة</h4>
-          <p>تطبيق للعميل يتصفح العروض ويطلب، وتطبيق للتاجر يدير متجره ومخزونه وطلباته، كلاهما متصل بواجهة برمجية واحدة للمتاجر والمنتجات.</p>
-        </div>
-      </div>
-      <div class="proj">
-        <img src="assets/img/projects/diyar.webp" width="1200" height="975" alt="موقع ديار العقاري ولوحة إدارة الموقع" loading="lazy">
-        <div class="body">
-          <div class="tags"><span class="tag">عقاري</span><span class="tag">ويب</span></div>
-          <h4>دِيَار — منصة عقارية</h4>
-          <p>موقع يعرض الوحدات بصورها ويفلتر النتائج بحسب الحي والسعر والمساحة، ولوحة إدارة يحدّث منها المكتب الوحدات والطلبات والمدونة دون تعديل في الكود.</p>
-        </div>
-      </div>
-      <div class="proj">
-        <img src="assets/img/projects/crm.webp" width="1200" height="975" alt="لوحة تحكم نظام إدارة العملاء والصفقات العقارية" loading="lazy">
-        <div class="body">
-          <div class="tags"><span class="tag">أنظمة</span><span class="tag">عقاري</span></div>
-          <h4>CRM العقارات — إدارة العلاقات والصفقات</h4>
-          <p>نظام واحد يجمع العملاء والوحدات العقارية والصفقات والتقارير، فيتابع المكتب كل عميل من أول اتصال حتى إتمام البيع.</p>
-        </div>
-      </div>
-      <div class="proj" aria-hidden="true">
-        <img src="assets/img/projects/fitclub.webp" width="1200" height="975" alt="" loading="lazy">
-        <div class="body">
-          <div class="tags"><span class="tag">تطبيقات</span><span class="tag">أنظمة</span></div>
-          <h4>FIT CLUB — منصة اللياقة</h4>
-          <p>ثلاث واجهات تعمل على قاعدة واحدة: تطبيق للمتدرب يتابع خطته وحصصه، وتطبيق للمدرب يدير عملاءه وجلساته، ولوحة إدارة تراقب الاشتراكات والإيرادات.</p>
-        </div>
-      </div>
-      <div class="proj" aria-hidden="true">
-        <img src="assets/img/projects/treno.webp" width="1200" height="975" alt="" loading="lazy">
-        <div class="body">
-          <div class="tags"><span class="tag">تطبيقات</span><span class="tag">متاجر</span></div>
-          <h4>ترينو (Treno) — منصة تجارة</h4>
-          <p>تطبيق للعميل يتصفح العروض ويطلب، وتطبيق للتاجر يدير متجره ومخزونه وطلباته، كلاهما متصل بواجهة برمجية واحدة للمتاجر والمنتجات.</p>
-        </div>
-      </div>
-      <div class="proj" aria-hidden="true">
-        <img src="assets/img/projects/diyar.webp" width="1200" height="975" alt="" loading="lazy">
-        <div class="body">
-          <div class="tags"><span class="tag">عقاري</span><span class="tag">ويب</span></div>
-          <h4>دِيَار — منصة عقارية</h4>
-          <p>موقع يعرض الوحدات بصورها ويفلتر النتائج بحسب الحي والسعر والمساحة، ولوحة إدارة يحدّث منها المكتب الوحدات والطلبات والمدونة دون تعديل في الكود.</p>
-        </div>
-      </div>
-      <div class="proj" aria-hidden="true">
-        <img src="assets/img/projects/crm.webp" width="1200" height="975" alt="" loading="lazy">
-        <div class="body">
-          <div class="tags"><span class="tag">أنظمة</span><span class="tag">عقاري</span></div>
-          <h4>CRM العقارات — إدارة العلاقات والصفقات</h4>
-          <p>نظام واحد يجمع العملاء والوحدات العقارية والصفقات والتقارير، فيتابع المكتب كل عميل من أول اتصال حتى إتمام البيع.</p>
-        </div>
       </div>
     </div>
   </div>
@@ -906,7 +859,6 @@ const REVIEWS = [
     </div>
   </div>
 </footer>
-
 
 <script>
 (function(){
