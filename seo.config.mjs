@@ -62,6 +62,56 @@ export const pages = {
     crumb: 'من نحن',
     schema: ['Organization', 'LocalBusiness', 'BreadcrumbList']
   },
+  'blog.html': {
+    title: 'المدونة — مقالات عن بناء التطبيقات والأنظمة والمتاجر | بنيان',
+    description: 'مقالات عملية من بنيان عن تكلفة بناء التطبيقات، واختيار التقنية بين Flutter وReact Native، ومتى تحتاج نظامًا مخصصًا، وتهيئة المتاجر لمحركات البحث.',
+    path: '/blog.html',
+    type: 'website',
+    priority: '0.7',
+    changefreq: 'weekly',
+    crumb: 'المدونة',
+    schema: ['Organization', 'LocalBusiness', 'BreadcrumbList']
+  },
+  'blog-taklifat-tatbiq.html': {
+    title: 'كم تكلفة بناء تطبيق جوال؟ العوامل التي تحدد السعر | بنيان',
+    description: 'العوامل التي تحدد تكلفة بناء تطبيق جوال: الشاشات والتكاملات ولوحة الإدارة والمنصات والنشر والدعم، وكيف تقرأ عرض السعر قبل أن توقّع.',
+    path: '/blog-taklifat-tatbiq.html',
+    type: 'article',
+    priority: '0.6',
+    changefreq: 'yearly',
+    crumb: 'كم تكلفة بناء تطبيق جوال؟',
+    schema: ['Organization', 'BreadcrumbList', 'Article']
+  },
+  'blog-flutter-vs-react-native.html': {
+    title: 'Flutter أم React Native: كيف تختار لتطبيقك؟ | بنيان',
+    description: 'مقارنة عملية بين Flutter وReact Native: الواجهة والتحكم، القرب من النظام، خبرة الفريق، ومتى تختار كل تقنية لمشروعك.',
+    path: '/blog-flutter-vs-react-native.html',
+    type: 'article',
+    priority: '0.6',
+    changefreq: 'yearly',
+    crumb: 'Flutter أم React Native',
+    schema: ['Organization', 'BreadcrumbList', 'Article']
+  },
+  'blog-mata-tahtaj-nizam.html': {
+    title: 'متى تحتاج نظامًا مخصصًا بدل الملفات؟ | بنيان',
+    description: 'علامات تدل على أن شركتك تجاوزت مرحلة الملفات وجداول البيانات، وما يقدمه النظام المخصص فعلًا، وكيف تبدأ بأصغر جزء مفيد.',
+    path: '/blog-mata-tahtaj-nizam.html',
+    type: 'article',
+    priority: '0.6',
+    changefreq: 'yearly',
+    crumb: 'متى تحتاج نظامًا مخصصًا؟',
+    schema: ['Organization', 'BreadcrumbList', 'Article']
+  },
+  'blog-tahyiia-motor-bahth.html': {
+    title: 'كيف تجهّز متجرك الإلكتروني لمحركات البحث؟ | بنيان',
+    description: 'خطوات عملية لتهيئة المتجر الإلكتروني لمحركات البحث: صفحات المنتجات، سرعة الجوال، بنية التصنيفات، البيانات المنظمة، والقياس.',
+    path: '/blog-tahyiia-motor-bahth.html',
+    type: 'article',
+    priority: '0.6',
+    changefreq: 'yearly',
+    crumb: 'تهيئة المتجر لمحركات البحث',
+    schema: ['Organization', 'BreadcrumbList', 'Article']
+  },
   'works.html': {
     title: 'أعمالنا — نماذج مشاريع تطبيقات وأنظمة ومتاجر | بنيان',
     description: 'نماذج من أنواع المشاريع التي تنفذها بنيان: تطبيقات الجوال، أنظمة ولوحات التحكم، المتاجر الإلكترونية، الأتمتة، التصميم، والظهور في محركات البحث. اطلب مشروعك بنطاق عمل مكتوب.',
@@ -127,6 +177,17 @@ export function jsonLd(pageKey) {
       '@type': 'ItemList',
       name: p.items.name,
       itemListElement: p.items.list.map((n, i) => ({ '@type': 'ListItem', position: i + 1, name: n, url: url }))
+    });
+  }
+  if (p.schema.includes('Article')) {
+    graph.push({
+      '@type': 'Article',
+      headline: p.title,
+      description: p.description,
+      inLanguage: 'ar',
+      mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+      author: { '@id': site.url + '/#organization' },
+      publisher: { '@id': site.url + '/#organization' }
     });
   }
   return { '@context': 'https://schema.org', '@graph': graph };

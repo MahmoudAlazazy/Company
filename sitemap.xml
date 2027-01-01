@@ -19,6 +19,36 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://bunyan.sa/blog.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bunyan.sa/blog-taklifat-tatbiq.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bunyan.sa/blog-flutter-vs-react-native.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bunyan.sa/blog-mata-tahtaj-nizam.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bunyan.sa/blog-tahyiia-motor-bahth.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://bunyan.sa/works.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
