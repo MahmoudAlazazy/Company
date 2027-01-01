@@ -172,6 +172,8 @@ a{text-decoration:none;color:inherit}
 h1,h2,h3,h4{line-height:1.35;font-weight:700;letter-spacing:-.2px}
 
 /* ---------- header ---------- */
+header .wrap.nav{padding-inline-end:0}
+@media (max-width:768px){header .wrap.nav{padding-inline-end:0}}
 header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;gap:34px;height:82px}
 .brand{display:flex;align-items:center;gap:13px}
@@ -372,6 +374,7 @@ footer a:hover{color:var(--gold-200)}
 .wimg{position:relative;background:#E8EFEC;aspect-ratio:1200/975;overflow:hidden}
 .wimg .shot{width:100%;height:100%;object-fit:cover;display:block}
 .wbadge{position:absolute;z-index:3;top:12px;inset-inline-start:12px;font-size:11.5px;font-weight:700;color:#0A594B;background:#FFFCF2;border:1px solid rgba(11,49,34,.14);border-radius:20px;padding:5px 12px;box-shadow:0 8px 18px rgba(0,0,0,.22)}
+.wbadge.gov{color:#3B2A05;background:linear-gradient(135deg,#F6DE9B,#E1B33A);border-color:rgba(120,86,10,.28)}
 
 .wbody{padding:24px 24px 28px;display:flex;flex-direction:column;gap:12px;flex:1}
 .wbody h3{font-size:19px}
@@ -573,15 +576,15 @@ html{overflow-x:clip}
     </div>
         <div class="wgrid" id="wgrid">
       <article class="wcard" data-cat="realestate web">
-        <div class="wimg"><img class="shot" src="assets/img/projects/diyar.webp" alt="الصفحة الرئيسية لموقع ديار العقاري" loading="eager"></div>
+        <div class="wimg"><img class="shot" src="assets/img/projects/diyar.webp" alt="موقع ديار العقاري ولوحة إدارة الموقع" loading="eager"></div>
         <div class="wbody">
           <div class="tags"><span class="tag">عقاري</span><span class="tag">مواقع</span></div>
-          <h3>ديار (SAKNA) — موقع عقاري</h3>
+          <h3>دِيَار — منصة عقارية</h3>
           <p>موقع يعرض الوحدات العقارية ببحث وتصفية حسب النوع والمدينة والسعر، مع صفحات للمشروعات والمقالات ونظام استشارات ولوحة إدارة للمحتوى.</p>
         </div>
       </article>
       <article class="wcard" data-cat="store mobile">
-        <div class="wimg"><img class="shot" src="assets/img/projects/treno.webp" alt="شاشة المتجر في تطبيق Treno" loading="eager"></div>
+        <div class="wimg"><img class="shot" src="assets/img/projects/treno.webp" alt="تطبيق عميل ترينو وتطبيق التاجر" loading="eager"></div>
         <div class="wbody">
           <div class="tags"><span class="tag">متاجر</span><span class="tag">تطبيقات</span></div>
           <h3>Treno — تطبيق تسوّق الأزياء</h3>
@@ -589,7 +592,7 @@ html{overflow-x:clip}
         </div>
       </article>
       <article class="wcard" data-cat="store mobile">
-        <div class="wimg"><img class="shot" src="assets/img/projects/treno-vendor.webp" alt="شاشة الدخول في تطبيق Treno Vendor" loading="eager"></div>
+        <div class="wimg"><img class="shot" src="assets/img/projects/treno-vendor.webp" alt="تطبيق التاجر وتطبيق عميل ترينو" loading="eager"></div>
         <div class="wbody">
           <div class="tags"><span class="tag">متاجر</span><span class="tag">تطبيقات</span></div>
           <h3>Treno Vendor — تطبيق التجار</h3>
@@ -637,7 +640,7 @@ html{overflow-x:clip}
         </div>
       </article>
       <article class="wcard" data-cat="mobile systems">
-        <div class="wimg"><img class="shot" src="assets/img/projects/fitclub.webp" alt="شاشة المدرب في تطبيق FIT CLUB" loading="eager"></div>
+        <div class="wimg"><img class="shot" src="assets/img/projects/fitclub.webp" alt="تطبيق المتدرب وتطبيق المدرب ولوحة إدارة منصة FIT CLUB" loading="eager"></div>
         <div class="wbody">
           <div class="tags"><span class="tag">تطبيقات</span><span class="tag">أنظمة</span></div>
           <h3>FIT CLUB — منصة اللياقة</h3>
@@ -653,11 +656,19 @@ html{overflow-x:clip}
         </div>
       </article>
       <article class="wcard" data-cat="mobile">
-        <div class="wimg"><img class="shot" src="assets/img/projects/bustrack.webp" alt="بطاقة تطبيق توصيلة" loading="eager"></div>
+        <div class="wimg"><span class="wbadge gov">جامعة سوهاج</span><img class="shot" src="assets/img/projects/bustrack.webp" alt="بطاقة تطبيق توصيلة لمتابعة رحلات جامعة سوهاج" loading="eager"></div>
         <div class="wbody">
-          <div class="tags"><span class="tag">تطبيقات</span></div>
-          <h3>توصيلة (BusTrack) — تتبع الحافلات</h3>
-          <p>يتابع الطالب والموظف موقع حافلة الجامعة على الخريطة وخط سيرها، ويشارك السائق موقعه المباشر مع إدارة النقل.</p>
+          <div class="tags"><span class="tag">تطبيقات</span><span class="tag">جهة حكومية</span></div>
+          <h3>توصيلة — متابعة رحلات جامعة سوهاج</h3>
+          <p>منصة لتتبع رحلات الطلاب والسائقين وإدارة الأسطول لجامعة سوهاج: يتابع الطالب موقع الحافلة وخط سيرها على الخريطة، ويشارك السائق موقعه المباشر، وتدير الجامعة الأسطول من لوحة واحدة.</p>
+        </div>
+      </article>
+      <article class="wcard" data-cat="systems realestate">
+        <div class="wimg"><img class="shot" src="assets/img/projects/crm.webp" alt="لوحة تحكم نظام إدارة علاقات العملاء والوحدات العقارية" loading="eager"></div>
+        <div class="wbody">
+          <div class="tags"><span class="tag">أنظمة</span><span class="tag">عقاري</span></div>
+          <h3>CRM العقارات — إدارة العلاقات والصفقات</h3>
+          <p>نظام واحد يجمع العملاء والوحدات العقارية والصفقات والتقارير، فيتابع المكتب كل عميل من أول اتصال حتى إتمام البيع.</p>
         </div>
       </article>
     </div>
