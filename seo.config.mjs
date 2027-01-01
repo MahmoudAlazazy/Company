@@ -45,6 +45,25 @@ export const pages = {
     type: 'website',
     priority: '0.9',
     changefreq: 'monthly',
+    crumb: 'خدماتنا',
+    items: {
+      name: 'خدمات بنيان',
+      list: ['تطبيقات الأندرويد والآيفون', 'تطوير تطبيقات الويب والأنظمة', 'تطوير المواقع والمتاجر', 'الذكاء الاصطناعي والأتمتة', 'تصميم الواجهات وهوية العلامة', 'التسويق الإلكتروني والنمو']
+    },
+    schema: ['Organization', 'LocalBusiness', 'BreadcrumbList', 'ItemList']
+  },
+  'works.html': {
+    title: 'أعمالنا — نماذج مشاريع تطبيقات وأنظمة ومتاجر | بنيان',
+    description: 'نماذج من أنواع المشاريع التي تنفذها بنيان: تطبيقات الجوال، أنظمة ولوحات التحكم، المتاجر الإلكترونية، الأتمتة، التصميم، والظهور في محركات البحث. اطلب مشروعك بنطاق عمل مكتوب.',
+    path: '/works.html',
+    type: 'website',
+    priority: '0.8',
+    changefreq: 'monthly',
+    crumb: 'أعمالنا',
+    items: {
+      name: 'نماذج أعمال بنيان',
+      list: ['تطبيق جوال متعدد الخدمات', 'لوحة تحكم لإدارة العمليات', 'متجر إلكتروني متكامل', 'أتمتة سير عمل داخلي', 'نظام تصميم وهوية بصرية', 'ظهور في محركات البحث']
+    },
     schema: ['Organization', 'LocalBusiness', 'BreadcrumbList', 'ItemList']
   }
 };
@@ -84,27 +103,20 @@ export function jsonLd(pageKey) {
       publisher: { '@id': site.url + '/#organization' }
     });
   }
-  if (p.schema.includes('BreadcrumbList')) {
+  if (p.schema.includes('BreadcrumbList') && p.crumb) {
     graph.push({
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: site.url + '/' },
-        { '@type': 'ListItem', position: 2, name: 'خدماتنا', item: url }
+        { '@type': 'ListItem', position: 2, name: p.crumb, item: url }
       ]
     });
   }
-  if (p.schema.includes('ItemList')) {
+  if (p.schema.includes('ItemList') && p.items) {
     graph.push({
       '@type': 'ItemList',
-      name: 'خدمات بنيان',
-      itemListElement: [
-        'تطبيقات الأندرويد والآيفون',
-        'تطوير تطبيقات الويب والأنظمة',
-        'تطوير المواقع والمتاجر',
-        'الذكاء الاصطناعي والأتمتة',
-        'تصميم الواجهات وهوية العلامة',
-        'التسويق الإلكتروني والنمو'
-      ].map((n, i) => ({ '@type': 'ListItem', position: i + 1, name: n, url: site.url + '/services.html' }))
+      name: p.items.name,
+      itemListElement: p.items.list.map((n, i) => ({ '@type': 'ListItem', position: i + 1, name: n, url: url }))
     });
   }
   return { '@context': 'https://schema.org', '@graph': graph };
