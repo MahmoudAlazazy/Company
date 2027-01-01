@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 460" width="300" height="460" role="img" preserveAspectRatio="xMidYMid meet">
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EED189"/><stop offset="1" stop-color="#E1B33A"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFCF2"/></linearGradient>
+</defs>
+
+<rect x="24" y="44" width="146" height="216" rx="14" fill="url(#card)"/>
+<rect x="38" y="58" width="118" height="42" rx="10" fill="#E7F0EA"/>
+<rect x="50" y="70" width="56" height="8" rx="4" fill="#0A594B" opacity="0.5"/><rect x="50" y="86" width="34" height="7" rx="3" fill="#0A594B" opacity="0.28"/>
+<rect x="38" y="112" width="58" height="58" rx="10" fill="#0A594B" opacity=".85"/>
+<rect x="104" y="112" width="52" height="26" rx="8" fill="#EED189"/>
+<rect x="104" y="144" width="52" height="26" rx="8" fill="#E7F0EA"/>
+<rect x="38" y="184" width="118" height="8" rx="3" fill="#0A594B" opacity="0.26"/><rect x="38" y="202" width="90" height="8" rx="3" fill="#0A594B" opacity="0.2"/>
+<rect x="38" y="222" width="64" height="24" rx="12" fill="url(#gold)"/>
+<rect x="180" y="86" width="98" height="174" rx="14" fill="url(#card)" opacity=".95"/>
+<rect x="194" y="100" width="70" height="52" rx="10" fill="#E7F0EA"/>
+<circle cx="214" cy="126" r="11" fill="#E1B33A"/>
+<rect x="230" y="114" width="34" height="8" rx="4" fill="#0B3122" opacity="0.5"/><rect x="230" y="130" width="24" height="7" rx="3" fill="#0A594B" opacity="0.3"/>
+<rect x="194" y="166" width="70" height="8" rx="3" fill="#0A594B" opacity="0.24"/><rect x="194" y="182" width="52" height="8" rx="3" fill="#0A594B" opacity="0.18"/>
+<rect x="194" y="204" width="32" height="20" rx="10" fill="#0A594B"/>
+<rect x="232" y="204" width="32" height="20" rx="10" fill="#E7F0EA"/>
+<rect x="24" y="290" width="254" height="120" rx="14" fill="#0F3D2E" stroke="#FFFFFF" stroke-opacity=".1"/>
+<circle cx="62" cy="334" r="20" fill="#0B3122"/>
+<circle cx="106" cy="334" r="20" fill="#0A594B"/>
+<circle cx="150" cy="334" r="20" fill="#E1B33A"/>
+<circle cx="194" cy="334" r="20" fill="#EED189"/>
+<circle cx="238" cy="334" r="20" fill="#FFFCF2"/>
+<rect x="38" y="372" width="74" height="8" rx="4" fill="#FFFFFF" opacity="0.25"/><rect x="38" y="388" width="52" height="8" rx="4" fill="#FFFFFF" opacity="0.16"/>
+<path d="M150 176l26 26-11 2-5 11z" fill="#0B3122" opacity=".9"/>
+
+</svg>

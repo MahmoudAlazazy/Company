@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 460" width="300" height="460" role="img" preserveAspectRatio="xMidYMid meet">
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EED189"/><stop offset="1" stop-color="#E1B33A"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFCF2"/></linearGradient>
+</defs>
+
+<rect x="22" y="46" width="256" height="368" rx="18" fill="url(#card)"/>
+<rect x="22" y="46" width="256" height="52" rx="18" fill="#0A594B"/>
+<rect x="22" y="80" width="256" height="18" fill="#0A594B"/>
+<circle cx="46" cy="74" r="9" fill="#EED189"/>
+<rect x="62" y="69" width="52" height="9" rx="4" fill="#FFFFFF" opacity="0.55"/>
+<rect x="196" y="62" width="30" height="24" rx="8" fill="#FFFFFF" opacity=".2"/>
+<rect x="232" y="62" width="34" height="24" rx="8" fill="#E1B33A"/>
+<circle cx="249" cy="74" r="5" fill="#0B3122"/>
+<rect x="36" y="112" width="112" height="104" rx="12" fill="#E7F0EA"/>
+<rect x="60" y="132" width="64" height="42" rx="8" fill="#EED189"/>
+<circle cx="78" cy="146" r="6" fill="#E1B33A"/>
+<rect x="36" y="228" width="72" height="9" rx="4" fill="#0B3122" opacity="0.55"/><rect x="36" y="246" width="44" height="8" rx="3" fill="#0A594B" opacity="0.3"/>
+<rect x="36" y="266" width="52" height="20" rx="10" fill="#0A594B"/>
+<rect x="152" y="112" width="112" height="104" rx="12" fill="#F1F6F2"/>
+<rect x="176" y="132" width="64" height="42" rx="8" fill="#0A594B" opacity=".85"/>
+<circle cx="194" cy="146" r="6" fill="#EED189"/>
+<rect x="152" y="228" width="80" height="9" rx="4" fill="#0B3122" opacity="0.55"/><rect x="152" y="246" width="50" height="8" rx="3" fill="#0A594B" opacity="0.3"/>
+<rect x="152" y="266" width="52" height="20" rx="10" fill="#0A594B"/>
+<rect x="36" y="304" width="228" height="92" rx="14" fill="#0B3122"/>
+<circle cx="66" cy="350" r="17" fill="#EED189"/>
+<rect x="92" y="334" width="78" height="10" rx="5" fill="#FFFFFF" opacity="0.55"/><rect x="92" y="352" width="50" height="9" rx="4" fill="#FFFFFF" opacity="0.3"/>
+<rect x="196" y="334" width="56" height="30" rx="15" fill="url(#gold)"/>
+<rect x="210" y="345" width="28" height="8" rx="4" fill="#0B3122" opacity="0.85"/>
+<circle cx="246" cy="286" r="18" fill="#E1B33A"/>
+<path d="M238 286h16M246 278v16" stroke="#0B3122" stroke-width="2.8" stroke-linecap="round"/>
+
+</svg>

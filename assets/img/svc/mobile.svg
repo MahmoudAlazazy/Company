@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 460" width="300" height="460" role="img" preserveAspectRatio="xMidYMid meet">
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EED189"/><stop offset="1" stop-color="#E1B33A"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFCF2"/></linearGradient>
+</defs>
+
+<rect x="66" y="56" width="168" height="348" rx="34" fill="#0F3D2E" stroke="#E1B33A" stroke-opacity=".5" stroke-width="2"/>
+<rect x="74" y="64" width="152" height="332" rx="28" fill="url(#card)"/>
+<clipPath id="ph"><rect x="74" y="64" width="152" height="332" rx="28"/></clipPath>
+<g clip-path="url(#ph)">
+  <rect x="74" y="64" width="152" height="74" fill="#0A594B"/>
+  <circle cx="98" cy="100" r="13" fill="url(#gold)"/>
+  <rect x="118" y="86" width="70" height="9" rx="4" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="118" y="102" width="44" height="8" rx="3" fill="#FFFFFF" opacity="0.32"/>
+  <rect x="88" y="154" width="124" height="76" rx="14" fill="#EED189"/>
+  <rect x="102" y="168" width="58" height="9" rx="4" fill="#0B3122" opacity="0.7"/>
+  <rect x="102" y="186" width="80" height="8" rx="3" fill="#0B3122" opacity="0.42"/>
+  <rect x="102" y="202" width="40" height="7" rx="3" fill="#0B3122" opacity="0.28"/>
+  <circle cx="98" cy="256" r="10" fill="#0A594B"/><rect x="116" y="248" width="82" height="9" rx="3" fill="#0B3122" opacity="0.5"/><rect x="116" y="264" width="52" height="8" rx="3" fill="#0B3122" opacity="0.25"/>
+  <circle cx="98" cy="292" r="10" fill="#E1B33A"/><rect x="116" y="284" width="70" height="9" rx="3" fill="#0B3122" opacity="0.5"/><rect x="116" y="300" width="60" height="8" rx="3" fill="#0B3122" opacity="0.25"/>
+  <circle cx="98" cy="328" r="10" fill="#0A594B"/><rect x="116" y="320" width="78" height="9" rx="3" fill="#0B3122" opacity="0.5"/><rect x="116" y="336" width="44" height="8" rx="3" fill="#0B3122" opacity="0.25"/>
+  <rect x="74" y="356" width="152" height="40" fill="#0B3122"/>
+  <circle cx="114" cy="376" r="6" fill="#E1B33A"/><circle cx="150" cy="376" r="6" fill="#FFFFFF" opacity=".35"/><circle cx="186" cy="376" r="6" fill="#FFFFFF" opacity=".35"/>
+</g>
+<rect x="132" y="74" width="36" height="6" rx="3" fill="#FFFCF2" opacity=".85"/>
+<rect x="176" y="332" width="112" height="66" rx="16" fill="url(#card)"/>
+<circle cx="200" cy="365" r="14" fill="url(#gold)"/>
+<rect x="220" y="352" width="52" height="9" rx="4" fill="#0B3122" opacity="0.55"/><rect x="220" y="368" width="34" height="8" rx="3" fill="#0B3122" opacity="0.28"/>
+<circle cx="42" cy="110" r="11" fill="#EED189" opacity=".85"/>
+<circle cx="258" cy="140" r="6" fill="#E1B33A" opacity=".7"/>
+<circle cx="52" cy="330" r="5" fill="#EED189" opacity=".45"/>
+
+</svg>

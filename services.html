@@ -132,6 +132,10 @@
 </script>
 <!-- SEO:END -->
 
+
+
+
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Alexandria:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -373,13 +377,13 @@ footer a:hover{color:var(--gold-200)}
 .svc .acts .btn{height:46px;padding:0 24px;font-size:14.5px}
 .btn-line{border:1.5px solid #CFDCD5;color:var(--green-800);background:#fff}
 .btn-line:hover{border-color:var(--green-800)}
-.svc .side{background:linear-gradient(160deg,var(--green-900),#123F2E);display:flex;align-items:center;justify-content:center;padding:28px}
-.svc .side .tile{width:100%;border-radius:14px;border:1px solid rgba(225,179,58,.22);background:rgba(255,255,255,.03);padding:24px 20px;text-align:center}
+.svc .side{background:linear-gradient(160deg,var(--green-900),#123F2E);display:flex;align-items:stretch;justify-content:center;padding:0;overflow:hidden}
+.svc .side img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
 .svc .side .tile .en{font-family:'Poppins',sans-serif;font-size:11.5px;letter-spacing:3px;color:rgba(255,255,255,.5);margin-bottom:14px}
 .svc .side .tile .big{font-family:'Poppins',sans-serif;font-size:40px;font-weight:600;color:var(--gold-200);line-height:1}
 .svc .side .tile .ar{font-size:13.5px;color:rgba(255,255,255,.72);margin-top:12px;line-height:1.8}
 .note-band{background:var(--mint);border:1px solid #DCEBE2;border-radius:14px;padding:22px 26px;margin-top:34px;font-size:14.5px;color:#2F4A40;line-height:1.9}
-@media (max-width:1100px){.svc{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:1100px){.svc{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.svc .side{height:240px}}
 </style>
 </head>
 <body>
@@ -458,7 +462,7 @@ footer a:hover{color:var(--gold-200)}
             <a href="#" class="btn btn-line">شوف أعمالنا</a>
           </div>
         </div>
-        <div class="side"><div class="tile"><div class="en">MOBILE</div><div class="big">iOS · Android</div><div class="ar">تطبيق واحد على المنصتين بكود مشترك</div></div></div>
+        <div class="side"><img src="assets/img/svc/mobile.svg" alt="واجهة تطبيق جوال على شاشة هاتف" width="320" height="380" loading="lazy" decoding="async"></div></div>
       </article>
       <article class="svc">
         <div class="txt">
@@ -471,7 +475,7 @@ footer a:hover{color:var(--gold-200)}
             <a href="#" class="btn btn-line">شوف أعمالنا</a>
           </div>
         </div>
-        <div class="side"><div class="tile"><div class="en">SYSTEMS</div><div class="big">Web Apps</div><div class="ar">أنظمة إدارة مبنية على بياناتك</div></div></div>
+        <div class="side"><img src="assets/img/svc/webapp.svg" alt="لوحة تحكم على نافذة متصفح مع رسوم بيانية" width="320" height="380" loading="lazy" decoding="async"></div></div>
       </article>
       <article class="svc">
         <div class="txt">
@@ -484,7 +488,7 @@ footer a:hover{color:var(--gold-200)}
             <a href="#" class="btn btn-line">شوف أعمالنا</a>
           </div>
         </div>
-        <div class="side"><div class="tile"><div class="en">WEB</div><div class="big">E-commerce</div><div class="ar">موقع ومتجر جاهز للنمو</div></div></div>
+        <div class="side"><img src="assets/img/svc/store.svg" alt="واجهة متجر إلكتروني بمنتجات وسلة شراء" width="320" height="380" loading="lazy" decoding="async"></div></div>
       </article>
       <article class="svc">
         <div class="txt">
@@ -497,7 +501,7 @@ footer a:hover{color:var(--gold-200)}
             <a href="#" class="btn btn-line">شوف أعمالنا</a>
           </div>
         </div>
-        <div class="side"><div class="tile"><div class="en">AI</div><div class="big">Automation</div><div class="ar">أتمتة تعمل بدلًا من الخطوات اليدوية</div></div></div>
+        <div class="side"><img src="assets/img/svc/automation.svg" alt="مخطط أتمتة يربط خطوات العمل ببعضها" width="320" height="380" loading="lazy" decoding="async"></div></div>
       </article>
       <article class="svc">
         <div class="txt">
@@ -510,7 +514,7 @@ footer a:hover{color:var(--gold-200)}
             <a href="#" class="btn btn-line">شوف أعمالنا</a>
           </div>
         </div>
-        <div class="side"><div class="tile"><div class="en">DESIGN</div><div class="big">UI · UX</div><div class="ar">واجهات ونظام تصميم قابل للتوسع</div></div></div>
+        <div class="side"><img src="assets/img/svc/design.svg" alt="شاشات واجهات ووايرفريم ولوحة ألوان" width="320" height="380" loading="lazy" decoding="async"></div></div>
       </article>
       <article class="svc">
         <div class="txt">
@@ -523,7 +527,7 @@ footer a:hover{color:var(--gold-200)}
             <a href="#" class="btn btn-line">شوف أعمالنا</a>
           </div>
         </div>
-        <div class="side"><div class="tile"><div class="en">GROWTH</div><div class="big">SEO · Ads</div><div class="ar">نمو مبني على القياس لا الوعود</div></div></div>
+        <div class="side"><img src="assets/img/svc/seo.svg" alt="نتائج بحث مع مؤشرات أداء وحملات" width="320" height="380" loading="lazy" decoding="async"></div></div>
       </article>
     </div>
   </div>
