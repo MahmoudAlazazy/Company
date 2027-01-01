@@ -16,7 +16,7 @@ export const site = {
   themeColor: '#0B3122',
   // قيم مؤقتة — تتحول من العميل قبل النشر
   contact: {
-    telephone: '',   // placeholder:true — مثال مؤقت في الصفحة: +966 55 000 1234
+    telephone: '+201552681044',   // رقم التواصل (واتساب) الذي أرسله العميل
     email: '',       // placeholder:true — مثال مؤقت في الصفحة: hello@bunyan.sa
     address: '',     // placeholder:true — مثال مؤقت في الصفحة: الرياض
     city: '',        // placeholder:true
@@ -111,6 +111,26 @@ export const pages = {
     changefreq: 'yearly',
     crumb: 'تهيئة المتجر لمحركات البحث',
     schema: ['Organization', 'BreadcrumbList', 'Article']
+  },
+  'contact.html': {
+    title: 'تواصل معنا — اطلب عرض سعر لمشروعك | بنيان',
+    description: 'أخبرنا عن مشروعك: تطبيق جوال أو نظام أو متجر إلكتروني. اكتب الفكرة في سطرين ونرد بتصور مبدئي عن الخدمة المناسبة ونطاق العمل والخطوة التالية.',
+    path: '/contact.html',
+    type: 'website',
+    priority: '0.8',
+    changefreq: 'monthly',
+    crumb: 'تواصل معنا',
+    schema: ['Organization', 'LocalBusiness', 'BreadcrumbList']
+  },
+  'faq.html': {
+    title: 'الأسئلة الشائعة — التكلفة والمدة والملكية | بنيان',
+    description: 'أجوبة مباشرة عن أكثر ما يسأل عنه العملاء: مدة التنفيذ، طريقة تحديد السعر، ملكية الكود، الدعم بعد الإطلاق، الدفع على مراحل، وتعديل نطاق العمل.',
+    path: '/faq.html',
+    type: 'website',
+    priority: '0.7',
+    changefreq: 'monthly',
+    crumb: 'الأسئلة الشائعة',
+    schema: ['Organization', 'LocalBusiness', 'BreadcrumbList']
   },
   'works.html': {
     title: 'أعمالنا — نماذج مشاريع تطبيقات وأنظمة ومتاجر | بنيان',
